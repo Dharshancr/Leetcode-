@@ -1,0 +1,5 @@
+def count_characters(text):
+    count = ("10")
+    for ch in text:
+        count(ch) = count.get(ch, 0)*1
+    return count
